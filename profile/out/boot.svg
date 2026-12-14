@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="343" viewBox="0 0 900 343">
+<title>Shahzad — I build observability tools at Elastic. In Kibana, I work on synthetic monitoring, web performance and SLOs. TypeScript · React · Elasticsearch Berlin area, Germany</title>
+<defs>
+<pattern id="grid" width="45" height="45" patternUnits="userSpaceOnUse">
+<path d="M0 45V0H45" fill="none" stroke="#14281a"/>
+</pattern>
+</defs>
+<rect width="100%" height="100%" fill="#060c08"/>
+<rect width="100%" height="100%" fill="url(#grid)"/>
+<g font-family="Menlo,Consolas,'Liberation Mono',monospace">
+<rect width="900" height="40" fill="#09150c"/>
+<path d="M0 24V1H24M876 1H899V24" stroke="#65ff48" fill="none" stroke-width="2"/>
+<text x="36" y="26" fill="#9ab69e" font-size="15" font-weight="400" text-anchor="start">SYS://SHAHZAD31  // NODE:BERLIN</text>
+<circle cx="788" cy="21" r="5" fill="#65ff48"/>
+<text x="864" y="26" fill="#afffb1" font-size="15" font-weight="400" text-anchor="end">ONLINE</text>
+<path d="M0 40H900" stroke="#28532b"/>
+<text x="36" y="70" fill="#9ab69e" font-size="15" font-weight="400" text-anchor="start">~/boot</text>
+<text x="864" y="70" fill="#9ab69e" font-size="15" font-weight="400" text-anchor="end">// 00</text>
+<text x="36" y="100" fill="#9ab69e" font-size="16" font-weight="400" text-anchor="start">$ whoami</text>
+<defs><filter id="glow"><feGaussianBlur stdDeviation="6"/></filter></defs>
+<g filter="url(#glow)" opacity=".48"><text x="36" y="181" fill="#65ff48" font-size="80" font-weight="700" text-anchor="start">SHAHZAD</text></g>
+<text x="36" y="181" fill="#efffee" font-size="80" font-weight="700" text-anchor="start">SHAHZAD</text>
+<rect x="387" y="176" width="37" height="7" fill="#65ff48"/>
+<text x="36" y="224" fill="#65ff48" font-size="19" font-weight="400" text-anchor="start">&gt;&gt;</text>
+<text x="72" y="224" fill="#efffee" font-size="19" font-weight="400" text-anchor="start">I build observability tools at Elastic.</text>
+<text x="36" y="254" fill="#65ff48" font-size="19" font-weight="400" text-anchor="start">&gt;&gt;</text>
+<text x="72" y="254" fill="#efffee" font-size="19" font-weight="400" text-anchor="start">In Kibana, I work on synthetic monitoring, web performance and SLOs.</text>
+<text x="36" y="284" fill="#65ff48" font-size="19" font-weight="400" text-anchor="start">&gt;&gt;</text>
+<text x="72" y="284" fill="#efffee" font-size="19" font-weight="400" text-anchor="start">TypeScript · React · Elasticsearch</text>
+<text x="36" y="314" fill="#65ff48" font-size="19" font-weight="400" text-anchor="start">&gt;&gt;</text>
+<text x="72" y="314" fill="#efffee" font-size="19" font-weight="400" text-anchor="start">Berlin area, Germany</text>
+<path d="M0 342H900" stroke="#28532b"/>
+</g>
+</svg>

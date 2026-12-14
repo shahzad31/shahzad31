@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="225" height="110" viewBox="0 0 225 110">
+<title>Kibana</title>
+<defs>
+<pattern id="grid" width="45" height="45" patternUnits="userSpaceOnUse">
+<path d="M0 45V0H45" fill="none" stroke="#14281a"/>
+</pattern>
+</defs>
+<rect width="100%" height="100%" fill="#060c08"/>
+<rect width="100%" height="100%" fill="url(#grid)"/>
+<g font-family="Menlo,Consolas,'Liberation Mono',monospace">
+<path d="M6 6H203L219 22V84H6Z" fill="#09140c" stroke="#42743f"/>
+<text x="20" y="39" fill="#efffee" font-size="19" font-weight="700" text-anchor="start">Kibana</text>
+<text x="20" y="66" fill="#9ab69e" font-size="15" font-weight="400" text-anchor="start">elastic/kibana</text>
+<path d="M189 40l12 -12m-11 0h11v11" fill="none" stroke="#65ff48" stroke-width="2"/>
+</g>
+</svg>

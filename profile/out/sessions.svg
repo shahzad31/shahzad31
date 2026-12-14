@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="42" viewBox="0 0 900 42">
+<title>Sessions: Made the first sessions visible within seconds of setup.</title>
+<defs>
+<pattern id="grid" width="45" height="45" patternUnits="userSpaceOnUse">
+<path d="M0 45V0H45" fill="none" stroke="#14281a"/>
+</pattern>
+</defs>
+<rect width="100%" height="100%" fill="#060c08"/>
+<rect width="100%" height="100%" fill="url(#grid)"/>
+<g font-family="Menlo,Consolas,'Liberation Mono',monospace">
+<text x="36" y="27" fill="#a1ffae" font-size="17" font-weight="700" text-anchor="start">Sessions</text>
+<text x="189" y="27" fill="#efffee" font-size="17" font-weight="400" text-anchor="start">Made the first sessions visible within seconds of setup.</text>
+<text x="864" y="27" fill="#65ff48" font-size="19" font-weight="400" text-anchor="end">↗</text>
+</g>
+</svg>
