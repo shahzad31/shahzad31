@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="321" viewBox="0 0 900 321">
-<title>1,975 merged Kibana PRs · 1,945 public PRs reviewed</title>
+<title>1,998 merged Kibana PRs · 1,973 public PRs reviewed</title>
 <defs>
 <pattern id="grid" width="45" height="45" patternUnits="userSpaceOnUse">
 <path d="M0 45V0H45" fill="none" stroke="#14281a"/>
@@ -17,17 +17,17 @@
 <rect x="36" y="103" width="198" height="119" rx="4" fill="#08130b" stroke="#28532b"/>
 <path d="M36 115v-12h12" stroke="#65ff48" fill="none" stroke-width="2"/>
 <text x="50" y="130" fill="#9ab69e" font-size="15" font-weight="400" text-anchor="start">KIBANA PRs</text>
-<text x="50" y="177" fill="#65ff48" font-size="43" font-weight="700" text-anchor="start">1,975</text>
+<text x="50" y="177" fill="#65ff48" font-size="43" font-weight="700" text-anchor="start">1,998</text>
 <text x="50" y="207" fill="#9ab69e" font-size="15" font-weight="400" text-anchor="start">merged</text>
 <rect x="246" y="103" width="198" height="119" rx="4" fill="#08130b" stroke="#28532b"/>
 <path d="M246 115v-12h12" stroke="#65ff48" fill="none" stroke-width="2"/>
 <text x="260" y="130" fill="#9ab69e" font-size="15" font-weight="400" text-anchor="start">PUBLIC PRs</text>
-<text x="260" y="177" fill="#65ff48" font-size="43" font-weight="700" text-anchor="start">2,510</text>
-<text x="260" y="207" fill="#9ab69e" font-size="15" font-weight="400" text-anchor="start">2,152 merged</text>
+<text x="260" y="177" fill="#65ff48" font-size="43" font-weight="700" text-anchor="start">2,548</text>
+<text x="260" y="207" fill="#9ab69e" font-size="15" font-weight="400" text-anchor="start">2,178 merged</text>
 <rect x="456" y="103" width="198" height="119" rx="4" fill="#08130b" stroke="#28532b"/>
 <path d="M456 115v-12h12" stroke="#65ff48" fill="none" stroke-width="2"/>
 <text x="470" y="130" fill="#9ab69e" font-size="15" font-weight="400" text-anchor="start">PRs REVIEWED</text>
-<text x="470" y="177" fill="#65ff48" font-size="43" font-weight="700" text-anchor="start">1,945</text>
+<text x="470" y="177" fill="#65ff48" font-size="43" font-weight="700" text-anchor="start">1,973</text>
 <text x="470" y="207" fill="#9ab69e" font-size="15" font-weight="400" text-anchor="start">by other authors</text>
 <rect x="666" y="103" width="198" height="119" rx="4" fill="#08130b" stroke="#28532b"/>
 <path d="M666 115v-12h12" stroke="#65ff48" fill="none" stroke-width="2"/>
@@ -39,7 +39,7 @@
 <text x="432" y="259" fill="#efffee" font-size="17" font-weight="700" text-anchor="end">39</text>
 <text x="468" y="259" fill="#a1ffae" font-size="17" font-weight="400" text-anchor="start">Elastic PRs merged</text>
 <path d="M674 255H801" stroke="#45764c" stroke-dasharray="2 4"/>
-<text x="864" y="259" fill="#efffee" font-size="17" font-weight="700" text-anchor="end">2,141</text>
+<text x="864" y="259" fill="#efffee" font-size="17" font-weight="700" text-anchor="end">2,167</text>
 <text x="36" y="294" fill="#a1ffae" font-size="17" font-weight="400" text-anchor="start">Followers</text>
 <path d="M143 290H402" stroke="#45764c" stroke-dasharray="2 4"/>
 <text x="432" y="294" fill="#efffee" font-size="17" font-weight="700" text-anchor="end">20</text>
